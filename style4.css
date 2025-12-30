@@ -1,0 +1,23 @@
+
+.BIGBOX{
+    
+    background-color: rgb(253, 255, 254);
+    height: 600PX;width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+    padding: 50vh 0;
+    
+}
+.BOX1{
+    background-color: rgb(143, 111, 69);
+    height: 100PX;width: 100PX;
+}
+.BOX2{
+    background-color: blue;
+    height: 100PX;width: 100PX;
+}
+.BOX3{
+    background-color: brown;
+    height: 100PX;width: 100PX;
+}
